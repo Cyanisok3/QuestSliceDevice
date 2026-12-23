@@ -112,3 +112,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# OpenCVForUnity (local-only third-party plugin, not tracked)
+/Assets/OpenCVForUnity/
+/Assets/OpenCVForUnity.meta
