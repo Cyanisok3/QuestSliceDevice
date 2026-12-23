@@ -1,0 +1,32 @@
+{
+  "profiles": [
+    {
+      "proxyId": "phone",
+      "surfaceId": "desk",
+      "relation": "supportedBy",
+      "axis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "command": "SetClippingPlaneOffset",
+      "travelM": 0.2,
+      "gain": 3,
+      "limitM": 0.6
+    },
+    {
+      "proxyId": "phone",
+      "surfaceId": "desk",
+      "relation": "supportedBy",
+      "axis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "command": "SetClippingPlaneOffset",
+      "travelM": 0.1,
+      "gain": 6,
+      "limitM": 0.6
+    }
+  ]
+}

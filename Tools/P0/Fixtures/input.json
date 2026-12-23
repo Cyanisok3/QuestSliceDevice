@@ -1,0 +1,9 @@
+[
+  {"name":"verbatim and retry","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"r1","revision":2,"kind":"Amend","text":"Use 25 cm."},{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "}],"count":2,"active":true},
+  {"name":"cancel","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"r1","revision":2,"kind":"Amend","text":"Use 25 cm."},{"requestId":"r1","revision":3,"kind":"Cancel","text":"撤回"},{"requestId":"r1","revision":3,"kind":"Cancel","text":"撤回"}],"count":3,"active":false},
+  {"name":"conflicting revision","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"r1","revision":1,"kind":"Submit","text":"changed"}],"reject":true},
+  {"name":"gap","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"r1","revision":3,"kind":"Cancel","text":"撤回"}],"reject":true},
+  {"name":"mixed requests","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"other","revision":2,"kind":"Amend","text":"Use 25 cm."}],"reject":true},
+  {"name":"amend cancelled","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":"  Compare A and B.  "},{"requestId":"r1","revision":2,"kind":"Amend","text":"Use 25 cm."},{"requestId":"r1","revision":3,"kind":"Cancel","text":"撤回"},{"requestId":"r1","revision":4,"kind":"Amend","text":"Use 25 cm."}],"reject":true},
+  {"name":"empty submit","events":[{"requestId":"r1","revision":1,"kind":"Submit","text":" "}],"reject":true}
+]

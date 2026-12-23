@@ -1,0 +1,14 @@
+[
+  {
+    "requestId": "regions-01",
+    "revision": 1,
+    "kind": "Submit",
+    "text": "Compare endpoint density in regions A and B during the first two minutes."
+  },
+  {
+    "requestId": "regions-01",
+    "revision": 2,
+    "kind": "Amend",
+    "text": "Use the first three minutes instead."
+  }
+]

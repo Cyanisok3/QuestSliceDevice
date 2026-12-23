@@ -1,0 +1,23 @@
+[
+  {
+    "atMs": 0,
+    "observations": [
+      { "id": "desk", "kind": "Surface", "visibility": "Visible", "source": "manual" },
+      { "id": "card", "kind": "Object", "visibility": "Visible", "source": "texture",
+        "measurements": [{ "channel": "x", "value": 0.0, "unit": "m", "frame": "desk" }] },
+      { "id": "bottle", "kind": "Object", "visibility": "Visible", "source": "aruco", "markerId": 0 }
+    ],
+    "relations": [
+      { "subject": "card", "predicate": "supportedBy", "target": "desk", "state": "Present", "source": "manual" }
+    ]
+  },
+  {
+    "atMs": 150,
+    "observations": [
+      { "id": "desk", "kind": "Surface", "visibility": "Visible", "source": "manual" },
+      { "id": "card", "kind": "Object", "visibility": "OutOfView", "source": "texture" },
+      { "id": "bottle", "kind": "Object", "visibility": "Visible", "source": "aruco", "markerId": 0 }
+    ],
+    "relations": []
+  }
+]
